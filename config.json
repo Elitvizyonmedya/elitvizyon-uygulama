@@ -423,12 +423,20 @@
       "kripto",
       "cevirici",
       "hava",
+      "superlig",
       "whatsapp",
       "instagram",
       "produksiyon",
       "programlar",
       "kaydedilenler",
       "hakkimizda"
-    ]
+    ],
+    "superLig": true,
+    "superLigKaynaklar": {
+      "puan": "https://site.api.espn.com/apis/v2/sports/soccer/tur.1/standings",
+      "fikstur": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard",
+      "yedekPuan": "https://www.thesportsdb.com/api/v1/json/123/lookuptable.php?l=4339&s={season}",
+      "yedekFikstur": "https://www.thesportsdb.com/api/v1/json/123/eventsround.php?id=4339&r={week}&s={season}"
+    }
   }
 }

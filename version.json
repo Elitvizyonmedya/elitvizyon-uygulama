@@ -1,12 +1,12 @@
 {
-  "latestVersionName": "1.1.0",
-  "latestVersionCode": 2011,
+  "latestVersionName": "1.1.1",
+  "latestVersionCode": 2012,
   "apkUrl": "https://github.com/Elitvizyonmedya/elitvizyon-uygulama/releases/latest/download/elitvizyonmedya.apk",
-  "sha256": "5c5bf033cca9106ec249dee11fbdbc88e576ca02113b599ba12aa04e0299efba",
+  "sha256": "c4fb4639e72e78e3f23baf5a204eca675899f503a0908fcf328635f76def0a6f",
   "changelog": [
-    "Uygulama içeriği artık güncellemeden uzaktan yönetiliyor (slayt, reklam, duyuru).",
-    "Yeni sürüm olduğunda uygulama içinden güncelleme.",
-    "Genel iyileştirmeler."
+    "Süper Lig puan durumu ve fikstür eklendi.",
+    "Spor bölümünde Haberler, Puan Durumu ve Fikstür sekmeleri.",
+    "Uygulamalar menüsüne Süper Lig kısayolu eklendi."
   ],
   "force": false
 }
