@@ -13,6 +13,7 @@ Gizli bilgi (şifre, anahtar dosyası/keystore) bu depoya **asla** konmaz.
 - `duyuru`: Ana sayfanın üstündeki duyuru bandı. `metin` boşsa gösterilmez. `link` + `linkModu` (`inApp`/`external`).
 - `slayt`: Ana sayfa slaytının sırası. `tip`: `afis` | `reklam` | `haber` (haber = güncel ekonomi manşeti yuvası). `ref` ile `afisler`/`reklamlar` listesinden bir öğeyi seçer; isterseniz `baslik`, `gorsel`, `link`, `linkModu` ile öğeyi tek tek ezebilirsiniz. İki reklam yan yana gelmez.
 - `afisler`: Program afişleri (Programlarımız sayfasında da görünür). `link` + `linkModu` (`external` = YouTube/ tarayıcı).
+- `yanReklamSol` / `yanReklamSag`: Web sitesinin masaüstü yan reklamları (`gorsel`, `link`, `baslik`). `gorsel` boşsa sitede 'Reklam alanı' yer tutucusu görünür. Uygulama bu anahtarları kullanmaz.
 - `reklamlar`: Reklam görselleri, başlık ve bağlantı. `linkModu`: `inApp` (uygulama içinde aç), `external`, `none` (tam ekran görsel).
 - `iletisim`, `sosyal`, `uygulama`: Telefon, WhatsApp, e-posta, web, adres, sosyal medya, "Biz Kimiz" metni.
 - `haberKategorileri` / `haberKaynaklari`: RSS adresleri. (Sekme yapısı değişiklikleri **bir sonraki açılışta** devreye girer.)

@@ -451,5 +451,17 @@
       "GRA",
       "BTC"
     ]
+  },
+  "yanReklamSol": {
+    "gorsel": "",
+    "link": "",
+    "baslik": "",
+    "linkModu": "external"
+  },
+  "yanReklamSag": {
+    "gorsel": "",
+    "link": "",
+    "baslik": "",
+    "linkModu": "external"
   }
 }
