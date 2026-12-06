@@ -18,7 +18,29 @@ Gizli bilgi (şifre, anahtar dosyası/keystore) bu depoya **asla** konmaz.
 - `iletisim`, `sosyal`, `uygulama`: Telefon, WhatsApp, e-posta, web, adres, sosyal medya, "Biz Kimiz" metni.
 - `haberKategorileri` / `haberKaynaklari`: RSS adresleri. (Sekme yapısı değişiklikleri **bir sonraki açılışta** devreye girer.)
 - `produksiyon`: Prodüksiyon menüsündeki kutular (`kategori` bir kategori `id`'si; `programlar: true` = Programlarımız).
-- `ozellikler`: Prodüksiyon sekmesini aç/kapat, Uygulamalar menüsündeki modüller, `superLig` (Süper Lig puan durumu ve fikstür) ve `superLigKaynaklar` (puan/fikstür adresleri). Anahtarlar yoksa uygulama varsayılan kaynaklarla çalışır. `borsaBandi` (üstteki kayan borsa şeridi, varsayılan açık) ve `borsaBandiSemboller` (ör. XU100, XU030, USD, GRA, BTC). Şerit kapatılır veya sembol listesi uygulama yeniden derlenmeden değişir.
+- `ozellikler`: Prodüksiyon sekmesini aç/kapat, Uygulamalar menüsündeki modüller, `superLig` (Süper Lig puan durumu ve fikstür) ve `superLigKaynaklar` (puan/fikstür adresleri). Anahtarlar yoksa uygulama varsayılan kaynaklarla çalışır. `borsaBandi` (üstteki kayan borsa şeridi, varsayılan açık) ve `borsaBandiSemboller` (ör. XU100, XU030, USD, GRA, BTC). Şerit kapatılır veya sembol listesi uygulama yeniden derlenmeden değişir. `haberAra` (haber araması, varsayılan açık), `namazVakitleri` (namaz vakitleri kartı ve Uygulamalar > Namaz, varsayılan açık).
+- `ozellikler.bildirimler`: Bildirim türlerini uzaktan açıp kapatır (`sonDakika`, `feyman`, `duyuru`, `namazVakti`; varsayılan açık) ve `maxSaatlik` (son dakika için saatteki üst sınır, varsayılan 3).
+- `bildirim`: Kullanıcılara tek seferlik manuel bildirim göndermek için. Ayrıntı aşağıda.
+
+## Manuel bildirim göndermek
+Uygulama Firebase kullanmaz; arka planda yaklaşık 15 dakikada bir `config.json`'u kontrol eder. Yeni bir duyuru için `bildirim` nesnesini güncelleyip bu depoya commit/push edin:
+
+```json
+"bildirim": {
+  "id": "2026-12-08-1",
+  "baslik": "Başlık",
+  "metin": "Kısa mesaj",
+  "link": "https://www.elitvizyonmedya.com",
+  "linkModu": "inApp",
+  "bitis": "2026-12-09T00:00:00+03:00"
+}
+```
+
+- Her gönderide **yeni, benzersiz bir `id`** kullanın. Aynı `id` ikinci kez bildirim üretmez.
+- `baslik` zorunludur; `metin`, `link` ve `bitis` (ISO 8601, isteğe bağlı son geçerlilik) isteğe bağlıdır.
+- `linkModu`: `inApp` (uygulama içi tarayıcı), `external` (dış uygulama) veya `none`.
+- Bildirimin telefona ulaşması, GitHub'ın ham dosya önbelleği (~5 dk) artı yoklama aralığı (en fazla ~15 dk) kadar gecikebilir.
+- Bildirimleri kapatmak için `id`'yi boş bırakın veya `ozellikler.bildirimler.duyuru` değerini `false` yapın.
 
 Görseller `images/` klasöründedir. Yeni görseli buraya yükleyip `gorsel` alanına şu biçimde yazın:
 `https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/images/DOSYA.webp`

@@ -1,12 +1,12 @@
 {
-  "latestVersionName": "1.1.2",
-  "latestVersionCode": 2013,
+  "latestVersionName": "1.2.0",
+  "latestVersionCode": 2014,
   "apkUrl": "https://github.com/Elitvizyonmedya/elitvizyon-uygulama/releases/latest/download/elitvizyonmedya.apk",
-  "sha256": "5656963c4f7347534f794aedfca40824b45c3bb949ee0635e594f088baf22eb7",
+  "sha256": "f1e1ea2999ff35e982d78b450f4c8ec44b9be48387e69c351c35e53004681610",
   "changelog": [
-    "Üste kayan borsa şeridi eklendi (BIST 100/30, döviz, gram altın, Bitcoin).",
-    "Şerit ana sayfa ve ana sekmelerde görünür; dokununca Piyasalar açılır.",
-    "Uygulama içi güncellemede kurulum onaylanmadan tamamlanmış gibi kapanma düzeltildi."
+    "Anlık bildirimler eklendi: son dakika haberleri, Feyman TV yeni videoları ve uzaktan duyurular (Google hesabı gerektirmez).",
+    "Namaz vakitleri eklendi: 81 il, Diyanet hesaplama yöntemi, sonraki vakte geri sayım ve isteğe bağlı ezan vakti bildirimi.",
+    "Haber araması eklendi: tüm kaynakların başlık ve özetlerinde arama, son aramalar hatırlanır."
   ],
   "force": false
 }

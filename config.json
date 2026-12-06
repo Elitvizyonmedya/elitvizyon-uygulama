@@ -1,5 +1,5 @@
 {
-  "configVersion": 1,
+  "configVersion": 2,
   "uygulama": {
     "ad": "Elitvizyonmedya",
     "slogan": "Gündem, piyasalar ve hava durumu — tek ekranda.",
@@ -424,6 +424,7 @@
       "cevirici",
       "hava",
       "superlig",
+      "namaz",
       "whatsapp",
       "instagram",
       "produksiyon",
@@ -450,7 +451,16 @@
       "GBP",
       "GRA",
       "BTC"
-    ]
+    ],
+    "bildirimler": {
+      "sonDakika": true,
+      "feyman": true,
+      "duyuru": true,
+      "namazVakti": true,
+      "maxSaatlik": 3
+    },
+    "namazVakitleri": true,
+    "haberAra": true
   },
   "yanReklamSol": {
     "gorsel": "",
@@ -463,5 +473,12 @@
     "link": "",
     "baslik": "",
     "linkModu": "external"
+  },
+  "bildirim": {
+    "id": "",
+    "baslik": "",
+    "metin": "",
+    "link": "",
+    "linkModu": "inApp"
   }
 }
