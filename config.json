@@ -417,7 +417,6 @@
   ],
   "ozellikler": {
     "produksiyonSekmesi": true,
-    "haberSlaytSayisi": 4,
     "moduller": [
       "doviz",
       "altin",

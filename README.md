@@ -17,7 +17,7 @@ Gizli bilgi (şifre, anahtar dosyası/keystore) bu depoya **asla** konmaz.
 - `iletisim`, `sosyal`, `uygulama`: Telefon, WhatsApp, e-posta, web, adres, sosyal medya, "Biz Kimiz" metni.
 - `haberKategorileri` / `haberKaynaklari`: RSS adresleri. (Sekme yapısı değişiklikleri **bir sonraki açılışta** devreye girer.)
 - `produksiyon`: Prodüksiyon menüsündeki kutular (`kategori` bir kategori `id`'si; `programlar: true` = Programlarımız).
-- `ozellikler`: Prodüksiyon sekmesini aç/kapat, slayttaki haber sayısı, Uygulamalar menüsündeki modüller.
+- `ozellikler`: Prodüksiyon sekmesini aç/kapat, Uygulamalar menüsündeki modüller.
 
 Görseller `images/` klasöründedir. Yeni görseli buraya yükleyip `gorsel` alanına şu biçimde yazın:
 `https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/images/DOSYA.webp`
