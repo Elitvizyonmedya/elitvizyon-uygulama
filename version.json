@@ -1,12 +1,12 @@
 {
-  "latestVersionName": "1.1.1",
-  "latestVersionCode": 2012,
+  "latestVersionName": "1.1.2",
+  "latestVersionCode": 2013,
   "apkUrl": "https://github.com/Elitvizyonmedya/elitvizyon-uygulama/releases/latest/download/elitvizyonmedya.apk",
-  "sha256": "c4fb4639e72e78e3f23baf5a204eca675899f503a0908fcf328635f76def0a6f",
+  "sha256": "5656963c4f7347534f794aedfca40824b45c3bb949ee0635e594f088baf22eb7",
   "changelog": [
-    "Süper Lig puan durumu ve fikstür eklendi.",
-    "Spor bölümünde Haberler, Puan Durumu ve Fikstür sekmeleri.",
-    "Uygulamalar menüsüne Süper Lig kısayolu eklendi."
+    "Üste kayan borsa şeridi eklendi (BIST 100/30, döviz, gram altın, Bitcoin).",
+    "Şerit ana sayfa ve ana sekmelerde görünür; dokununca Piyasalar açılır.",
+    "Uygulama içi güncellemede kurulum onaylanmadan tamamlanmış gibi kapanma düzeltildi."
   ],
   "force": false
 }
