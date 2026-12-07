@@ -18,9 +18,24 @@ Gizli bilgi (şifre, anahtar dosyası/keystore) bu depoya **asla** konmaz.
 - `iletisim`, `sosyal`, `uygulama`: Telefon, WhatsApp, e-posta, web, adres, sosyal medya, "Biz Kimiz" metni.
 - `haberKategorileri` / `haberKaynaklari`: RSS adresleri. (Sekme yapısı değişiklikleri **bir sonraki açılışta** devreye girer.)
 - `produksiyon`: Prodüksiyon menüsündeki kutular (`kategori` bir kategori `id`'si; `programlar: true` = Programlarımız).
-- `ozellikler`: Prodüksiyon sekmesini aç/kapat, Uygulamalar menüsündeki modüller, `superLig` (Süper Lig puan durumu ve fikstür) ve `superLigKaynaklar` (puan/fikstür adresleri). Anahtarlar yoksa uygulama varsayılan kaynaklarla çalışır. `borsaBandi` (üstteki kayan borsa şeridi, varsayılan açık) ve `borsaBandiSemboller` (ör. XU100, XU030, USD, GRA, BTC). Şerit kapatılır veya sembol listesi uygulama yeniden derlenmeden değişir. `haberAra` (haber araması, varsayılan açık), `namazVakitleri` (namaz vakitleri kartı ve Uygulamalar > Namaz, varsayılan açık).
+- `ozellikler`: Prodüksiyon sekmesini aç/kapat, Uygulamalar menüsündeki modüller, `superLig` (Süper Lig puan durumu ve fikstür) ve `superLigKaynaklar` (puan/fikstür adresleri). Anahtarlar yoksa uygulama varsayılan kaynaklarla çalışır. `borsaBandi` (üstteki kayan borsa şeridi, varsayılan açık) ve `borsaBandiSemboller` (ör. XU100, XU030, USD, GRA, BTC). Şerit kapatılır veya sembol listesi uygulama yeniden derlenmeden değişir. `haberAra` (haber araması, varsayılan açık), `namazVakitleri` (namaz vakitleri kartı ve Uygulamalar > Namaz, varsayılan açık). `canliTv` (Canlı TV bölümü, varsayılan açık).
 - `ozellikler.bildirimler`: Bildirim türlerini uzaktan açıp kapatır (`sonDakika`, `feyman`, `duyuru`, `namazVakti`; varsayılan açık) ve `maxSaatlik` (son dakika için saatteki üst sınır, varsayılan 3).
 - `bildirim`: Kullanıcılara tek seferlik manuel bildirim göndermek için. Ayrıntı aşağıda.
+
+
+- `canliTv` (kök): Canlı TV kanalları listesi. Her öğe: `ad`, `tip` (`youtube` veya `web`), `url`, isteğe bağlı `kanalId` (YouTube kanal kimliği, UC... ile başlar) ve isteğe bağlı `yedekUrl` (gömme çalışmazsa açılacak resmi sayfa, ör. https://www.bloomberght.com/tv). Liste boşsa bölüm gizlenir; anahtar yoksa Bloomberg HT varsayılanı kullanılır. Yalnızca resmi adresler kabul edilir (YouTube, bloomberght.com). Yeni kanal eklemek için yeniden derleme gerekmez.
+
+## Canlı TV
+Varsayılan kanal, Bloomberg HT'nin resmi YouTube canlı yayınıdır (`https://www.youtube.com/@BloombergHT/live`). Uygulama güncel yayın kimliğini bu adresten çözümler ve resmi YouTube gömme oynatıcısında, uygulama içinde oynatır. Gömme mümkün değilse resmi sayfa uygulama içi tarayıcıda açılır. Üçüncü taraf yeniden yayın adresleri kullanılmaz.
+
+Başka bir resmi kanal eklemek (ör. Feyman TV canlı):
+
+```json
+"canliTv": [
+  {"ad": "Bloomberg HT", "tip": "youtube", "url": "https://www.youtube.com/@BloombergHT/live", "kanalId": "UCApLxl6oYQafxvykuoC2uxQ", "yedekUrl": "https://www.bloomberght.com/tv"},
+  {"ad": "Feyman TV", "tip": "youtube", "url": "https://www.youtube.com/@FeymanTV/live", "kanalId": "UC-y0kUnL0BfYlkbnYjadvDw"}
+]
+```
 
 ## Manuel bildirim göndermek
 Uygulama Firebase kullanmaz; arka planda yaklaşık 15 dakikada bir `config.json`'u kontrol eder. Yeni bir duyuru için `bildirim` nesnesini güncelleyip bu depoya commit/push edin:

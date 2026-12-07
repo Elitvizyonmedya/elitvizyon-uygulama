@@ -1,12 +1,12 @@
 {
-  "latestVersionName": "1.2.0",
-  "latestVersionCode": 2014,
+  "latestVersionName": "1.2.1",
+  "latestVersionCode": 2015,
   "apkUrl": "https://github.com/Elitvizyonmedya/elitvizyon-uygulama/releases/latest/download/elitvizyonmedya.apk",
-  "sha256": "f1e1ea2999ff35e982d78b450f4c8ec44b9be48387e69c351c35e53004681610",
+  "sha256": "c468b87454389b0c4704e88a57669e300f05c7e30e2700e5870f7bcf9910dbdf",
   "changelog": [
-    "Anlık bildirimler eklendi: son dakika haberleri, Feyman TV yeni videoları ve uzaktan duyurular (Google hesabı gerektirmez).",
-    "Namaz vakitleri eklendi: 81 il, Diyanet hesaplama yöntemi, sonraki vakte geri sayım ve isteğe bağlı ezan vakti bildirimi.",
-    "Haber araması eklendi: tüm kaynakların başlık ve özetlerinde arama, son aramalar hatırlanır."
+    "Canlı TV eklendi: Bloomberg HT resmi YouTube canlı yayını uygulama içinde izlenir.",
+    "Yayın kimliği kanalın /live adresinden güncel olarak çözülür; gömülemezse resmi sayfa açılır.",
+    "Uygulamalar menüsü ve yan menüde CANLI rozetli giriş; tam ekran ve yatay görünüm."
   ],
   "force": false
 }

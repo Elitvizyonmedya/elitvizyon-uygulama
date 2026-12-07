@@ -1,5 +1,5 @@
 {
-  "configVersion": 2,
+  "configVersion": 3,
   "uygulama": {
     "ad": "Elitvizyonmedya",
     "slogan": "Gündem, piyasalar ve hava durumu — tek ekranda.",
@@ -423,6 +423,7 @@
       "kripto",
       "cevirici",
       "hava",
+      "canlitv",
       "superlig",
       "namaz",
       "whatsapp",
@@ -460,7 +461,8 @@
       "maxSaatlik": 3
     },
     "namazVakitleri": true,
-    "haberAra": true
+    "haberAra": true,
+    "canliTv": true
   },
   "yanReklamSol": {
     "gorsel": "",
@@ -480,5 +482,14 @@
     "metin": "",
     "link": "",
     "linkModu": "inApp"
-  }
+  },
+  "canliTv": [
+    {
+      "ad": "Bloomberg HT",
+      "tip": "youtube",
+      "url": "https://www.youtube.com/@BloombergHT/live",
+      "kanalId": "UCApLxl6oYQafxvykuoC2uxQ",
+      "yedekUrl": "https://www.bloomberght.com/tv"
+    }
+  ]
 }
