@@ -1,5 +1,5 @@
 {
-  "configVersion": 4,
+  "configVersion": 5,
   "uygulama": {
     "ad": "Elitvizyonmedya",
     "slogan": "Gündem, piyasalar ve hava durumu — tek ekranda.",
@@ -175,8 +175,8 @@
         "url": "https://www.cnnturk.com/feed/rss/all/news"
       },
       {
-        "ad": "Sözcü",
-        "url": "https://www.sozcu.com.tr/feeds-rss-category-sozcu"
+        "ad": "A Haber",
+        "url": "https://www.ahaber.com.tr/rss/anasayfa.xml"
       },
       {
         "ad": "BBC Türkçe",
@@ -193,8 +193,8 @@
         "url": "https://www.cnnturk.com/feed/rss/ekonomi/news"
       },
       {
-        "ad": "Sözcü",
-        "url": "https://www.sozcu.com.tr/feeds-rss-category-ekonomi"
+        "ad": "A Haber",
+        "url": "https://www.ahaber.com.tr/rss/ekonomi.xml"
       },
       {
         "ad": "NTV",
@@ -229,8 +229,8 @@
           "url": "https://www.ntv.com.tr/gundem.rss"
         },
         {
-          "ad": "Sözcü",
-          "url": "https://www.sozcu.com.tr/feeds-rss-category-gundem"
+          "ad": "A Haber",
+          "url": "https://www.ahaber.com.tr/rss/gundem.xml"
         }
       ]
     },
@@ -293,8 +293,8 @@
           "url": "https://www.ntv.com.tr/teknoloji.rss"
         },
         {
-          "ad": "Sözcü",
-          "url": "https://www.sozcu.com.tr/feeds-rss-category-bilim-teknoloji"
+          "ad": "A Haber",
+          "url": "https://www.ahaber.com.tr/rss/teknoloji.xml"
         }
       ]
     },
@@ -307,8 +307,8 @@
           "url": "https://www.cnnturk.com/feed/rss/magazin/news"
         },
         {
-          "ad": "Sözcü",
-          "url": "https://www.sozcu.com.tr/feeds-rss-category-magazin"
+          "ad": "A Haber",
+          "url": "https://www.ahaber.com.tr/rss/magazin.xml"
         },
         {
           "ad": "Habertürk",
@@ -347,8 +347,8 @@
           "url": "https://www.ntv.com.tr/yasam.rss"
         },
         {
-          "ad": "Sözcü",
-          "url": "https://www.sozcu.com.tr/feeds-rss-category-hayat"
+          "ad": "A Haber",
+          "url": "https://www.ahaber.com.tr/rss/yasam.xml"
         },
         {
           "ad": "Habertürk",
@@ -371,10 +371,6 @@
         {
           "ad": "TRT Haber",
           "url": "https://www.trthaber.com/kultur_sanat_articles.rss"
-        },
-        {
-          "ad": "Sözcü",
-          "url": "https://www.sozcu.com.tr/feeds-rss-category-kultur-sanat"
         }
       ]
     }

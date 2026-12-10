@@ -1,11 +1,11 @@
 {
-  "latestVersionName": "1.2.3",
-  "latestVersionCode": 2017,
+  "latestVersionName": "1.2.4",
+  "latestVersionCode": 2018,
   "apkUrl": "https://github.com/Elitvizyonmedya/elitvizyon-uygulama/releases/latest/download/elitvizyonmedya.apk",
-  "sha256": "dcf5cc8971a209e35b5ffcc98069304da4edd3b628d5b3b0cd7b0f92992eabf0",
+  "sha256": "1f2c2a598f83fb79201fadece63b4abdaec5eafc3ee54101cb33f216598df9bc",
   "changelog": [
-    "Ana sayfa üst çubuğundaki \"Elitvizyonmedya\" yazısı artık kesilmeden, üç nokta olmadan tam görünüyor.",
-    "Alt menüdeki \"UYGULAMALAR\" ve \"HAKKIMIZDA\" etiketleri artık tek satırda, dar ekranlarda ve büyük yazı boyutunda da sığıyor."
+    "Ana sayfa slaytındaki haber kartlarında kaynak adı (CNN Türk, NTV vb.) artık yazmıyor; kategori etiketi, başlık ve görsel duruyor.",
+    "Sözcü haberleri yerine A Haber'den haber çekiliyor."
   ],
   "force": false
 }
