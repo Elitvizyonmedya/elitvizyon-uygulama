@@ -1,12 +1,12 @@
 {
-  "latestVersionName": "1.2.1",
-  "latestVersionCode": 2015,
+  "latestVersionName": "1.2.2",
+  "latestVersionCode": 2016,
   "apkUrl": "https://github.com/Elitvizyonmedya/elitvizyon-uygulama/releases/latest/download/elitvizyonmedya.apk",
-  "sha256": "c468b87454389b0c4704e88a57669e300f05c7e30e2700e5870f7bcf9910dbdf",
+  "sha256": "498958d3d82f9f6f97432f31c5689a9dfc204291debcd68acc70909fb02958f6",
   "changelog": [
-    "Canlı TV eklendi: Bloomberg HT resmi YouTube canlı yayını uygulama içinde izlenir.",
-    "Yayın kimliği kanalın /live adresinden güncel olarak çözülür; gömülemezse resmi sayfa açılır.",
-    "Uygulamalar menüsü ve yan menüde CANLI rozetli giriş; tam ekran ve yatay görünüm."
+    "Ana sayfa slaytındaki haber yuvaları artık Gündem, Spor, Magazin ve Ekonomi başlıklarından karışık dolduruluyor.",
+    "Her haber kartında kategori etiketi gösteriliyor (ör. SPOR, MAGAZİN).",
+    "Slayt yuvalarına config.json üzerinden kategori atanabiliyor (\"kategori\": \"spor\")."
   ],
   "force": false
 }

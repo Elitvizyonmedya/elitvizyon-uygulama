@@ -1,5 +1,5 @@
 {
-  "configVersion": 3,
+  "configVersion": 4,
   "uygulama": {
     "ad": "Elitvizyonmedya",
     "slogan": "Gündem, piyasalar ve hava durumu — tek ekranda.",
@@ -96,56 +96,64 @@
       "ref": "onder-akgun"
     },
     {
-      "tip": "haber"
+      "tip": "haber",
+      "kategori": "gundem"
     },
     {
       "tip": "reklam",
       "ref": "mcdonalds"
     },
     {
-      "tip": "haber"
+      "tip": "haber",
+      "kategori": "spor"
     },
     {
       "tip": "afis",
       "ref": "eylul-yildirim"
     },
     {
-      "tip": "haber"
+      "tip": "haber",
+      "kategori": "magazin"
     },
     {
       "tip": "reklam",
       "ref": "shell"
     },
     {
-      "tip": "haber"
+      "tip": "haber",
+      "kategori": "ekonomi"
     },
     {
       "tip": "afis",
       "ref": "saniye-sen"
     },
     {
-      "tip": "haber"
+      "tip": "haber",
+      "kategori": "gundem"
     },
     {
       "tip": "reklam",
       "ref": "arcelik"
     },
     {
-      "tip": "haber"
+      "tip": "haber",
+      "kategori": "spor"
     },
     {
       "tip": "afis",
       "ref": "ercan-kezer"
     },
     {
-      "tip": "haber"
+      "tip": "haber",
+      "kategori": "magazin"
     },
     {
       "tip": "reklam",
       "ref": "elitx"
     },
     {
-      "tip": "haber"
+      "tip": "haber",
+      "kategori": "ekonomi"
     }
   ],
   "haberKaynaklari": {

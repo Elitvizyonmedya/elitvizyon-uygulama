@@ -11,7 +11,7 @@ Gizli bilgi (şifre, anahtar dosyası/keystore) bu depoya **asla** konmaz.
 
 `config.json` içinde neler var:
 - `duyuru`: Ana sayfanın üstündeki duyuru bandı. `metin` boşsa gösterilmez. `link` + `linkModu` (`inApp`/`external`).
-- `slayt`: Ana sayfa slaytının sırası. `tip`: `afis` | `reklam` | `haber` (haber = güncel ekonomi manşeti yuvası). `ref` ile `afisler`/`reklamlar` listesinden bir öğeyi seçer; isterseniz `baslik`, `gorsel`, `link`, `linkModu` ile öğeyi tek tek ezebilirsiniz. İki reklam yan yana gelmez.
+- `slayt`: Ana sayfa slaytının sırası. `tip`: `afis` | `reklam` | `haber` (haber = haber yuvası). Haber yuvasına isteğe bağlı `"kategori"` verilebilir (ör. `gundem`, `spor`, `magazin`, `ekonomi`; `haberKategorileri` içindeki `id`). Kategori verilmezse yuvalar Gündem, Spor, Magazin, Ekonomi sırasıyla karışık doldurulur. Bir kategori yüklenemezse o yuva diğer kategorilerden doldurulur. Her haber kartında kategori etiketi görünür. Eski uygulama sürümleri `kategori` alanını yok sayar. `ref` ile `afisler`/`reklamlar` listesinden bir öğeyi seçer; isterseniz `baslik`, `gorsel`, `link`, `linkModu` ile öğeyi tek tek ezebilirsiniz. İki reklam yan yana gelmez.
 - `afisler`: Program afişleri (Programlarımız sayfasında da görünür). `link` + `linkModu` (`external` = YouTube/ tarayıcı).
 - `yanReklamSol` / `yanReklamSag`: Web sitesinin masaüstü yan reklamları (`gorsel`, `link`, `baslik`). `gorsel` boşsa sitede 'Reklam alanı' yer tutucusu görünür. Uygulama bu anahtarları kullanmaz.
 - `reklamlar`: Reklam görselleri, başlık ve bağlantı. `linkModu`: `inApp` (uygulama içinde aç), `external`, `none` (tam ekran görsel).
