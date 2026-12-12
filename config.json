@@ -1,5 +1,5 @@
 {
-  "configVersion": 5,
+  "configVersion": 6,
   "uygulama": {
     "ad": "Elitvizyonmedya",
     "slogan": "Gündem, piyasalar ve hava durumu — tek ekranda.",
@@ -478,7 +478,25 @@
     },
     "namazVakitleri": true,
     "haberAra": true,
-    "canliTv": true
+    "canliTv": true,
+    "havaBandi": true,
+    "havaBandiSehirler": [
+      "İstanbul",
+      "Ankara",
+      "İzmir",
+      "Bursa",
+      "Antalya",
+      "Adana",
+      "Konya",
+      "Gaziantep",
+      "Kayseri",
+      "Trabzon",
+      "Samsun",
+      "Diyarbakır",
+      "Eskişehir",
+      "Erzurum",
+      "Van"
+    ]
   },
   "yanReklamSol": {
     "gorsel": "",
