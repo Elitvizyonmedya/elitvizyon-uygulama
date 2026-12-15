@@ -1,12 +1,11 @@
 {
-  "latestVersionName": "1.2.5",
-  "latestVersionCode": 2019,
+  "latestVersionName": "1.2.6",
+  "latestVersionCode": 2020,
   "apkUrl": "https://github.com/Elitvizyonmedya/elitvizyon-uygulama/releases/latest/download/elitvizyonmedya.apk",
-  "sha256": "6df015bd19ff0527562c3d2c57e916887f650987d2ca1e473447b6a7e36c5ac7",
+  "sha256": "a8d1812bd0146208ffa82baee4e4e106be5fd6908b128ee3e91e16ca185b1c34",
   "changelog": [
-    "Piyasa bandının altına, Türkiye'nin önemli şehirlerinin anlık hava durumunu gösteren kayan bir hava bandı eklendi.",
-    "Hava bandında şehir adı, hava durumu simgesi ve sıcaklık (°C) yer alıyor; bir şehre dokununca o şehrin hava durumu ekranı açılıyor.",
-    "Hava bandı uzaktan açılıp kapatılabilir ve şehir listesi değiştirilebilir."
+    "Sağlık, Kadın/Yaşam ve Kültür-Sanat kategorileri kaldırıldı; yerlerine Dergi eklendi.",
+    "Dergi sekmesi, menüdeki Dergi ve Prodüksiyon > Dergi, web sitesindeki dergiyi uygulama içinde açar; dergi sayfaları uygulama içinden okunabilir."
   ],
   "force": false
 }
