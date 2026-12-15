@@ -1,5 +1,5 @@
 {
-  "configVersion": 6,
+  "configVersion": 7,
   "uygulama": {
     "ad": "Elitvizyonmedya",
     "slogan": "Gündem, piyasalar ve hava durumu — tek ekranda.",
@@ -321,58 +321,9 @@
       ]
     },
     {
-      "id": "saglik",
-      "etiket": "SAĞLIK",
-      "kaynaklar": [
-        {
-          "ad": "TRT Haber",
-          "url": "https://www.trthaber.com/saglik_articles.rss"
-        },
-        {
-          "ad": "CNN Türk",
-          "url": "https://www.cnnturk.com/feed/rss/saglik/news"
-        }
-      ]
-    },
-    {
-      "id": "kadin",
-      "etiket": "KADIN/YAŞAM",
-      "kaynaklar": [
-        {
-          "ad": "CNN Türk",
-          "url": "https://www.cnnturk.com/feed/rss/yasam/news"
-        },
-        {
-          "ad": "NTV",
-          "url": "https://www.ntv.com.tr/yasam.rss"
-        },
-        {
-          "ad": "A Haber",
-          "url": "https://www.ahaber.com.tr/rss/yasam.xml"
-        },
-        {
-          "ad": "Habertürk",
-          "url": "https://www.haberturk.com/rss/kategori/yasam.xml"
-        },
-        {
-          "ad": "Hürriyet",
-          "url": "https://www.hurriyet.com.tr/rss/yasam"
-        }
-      ]
-    },
-    {
-      "id": "kultur",
-      "etiket": "KÜLTÜR-SANAT",
-      "kaynaklar": [
-        {
-          "ad": "CNN Türk",
-          "url": "https://www.cnnturk.com/feed/rss/kultur-sanat/news"
-        },
-        {
-          "ad": "TRT Haber",
-          "url": "https://www.trthaber.com/kultur_sanat_articles.rss"
-        }
-      ]
+      "id": "dergi",
+      "etiket": "DERGİ",
+      "kaynaklar": []
     }
   ],
   "produksiyon": [
@@ -407,22 +358,10 @@
       "kategori": "teknoloji"
     },
     {
-      "etiket": "Sağlık",
-      "ikon": "saglik",
-      "renk": "#C62828",
-      "kategori": "saglik"
-    },
-    {
-      "etiket": "Kadın / Yaşam",
-      "ikon": "kadin",
-      "renk": "#AD1457",
-      "kategori": "kadin"
-    },
-    {
-      "etiket": "Kültür-Sanat",
-      "ikon": "kultur",
-      "renk": "#EF6C00",
-      "kategori": "kultur"
+      "etiket": "Dergi",
+      "ikon": "dergi",
+      "renk": "#E30613",
+      "kategori": "dergi"
     },
     {
       "etiket": "Programlarımız",
