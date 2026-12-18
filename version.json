@@ -1,12 +1,14 @@
 {
-  "latestVersionName": "1.2.9",
-  "latestVersionCode": 2023,
+  "latestVersionName": "1.2.10",
+  "latestVersionCode": 2024,
   "apkUrl": "https://github.com/Elitvizyonmedya/elitvizyon-uygulama/releases/latest/download/elitvizyonmedya.apk",
-  "sha256": "8e3c613ddc286fbfa15bc61e5b15ae0464775bdcde9502a6d5e8e297e5640414",
+  "sha256": "087b2fa966482a57c2a85c6a23d323c62f3f6920903445ed475f32e9886c832a",
   "changelog": [
-    "Yeni: Köşe Yazıları bölümü (Menü > Diğer > Köşe Yazıları). Köşe yazıları uygulama içinde listelenir ve okunur.",
-    "elitvizyon.net'e eklenen yeni köşe yazıları uygulamada otomatik görünür.",
-    "Diğer sekmeler, haberler, dergi, reklamlar ve tema aynı kaldı."
+    "Ana sayfa üst sekmeleri elitvizyon.net kategori menüsüyle aynı ad, sıra ve görünümde: ANASAYFA, GÜNDEM, EKONOMİ, SPOR, TEKNOLOJİ, DERGİ, MAGAZİN, ASTROLOJİ, KÖŞE YAZILARI, ELITX, ELİTVİZYON.",
+    "\"Prodüksiyon\" başlıkları sitedeki gibi \"Elitvizyon\" oldu (Menü, Elitvizyon sayfası ve Uygulamalar kısayolu).",
+    "Sitede üst menüde olmayan DÜNYA sekmesi kaldırıldı; Dünya haberleri Menü > Haberler > Dünya'dan ayrı sayfada açılır.",
+    "Sekme başlıkları sitedeki Barlow Condensed yazı tipiyle gösterilir.",
+    "Elitvizyon sayfasındaki Programlarımız kartı büyük yazı boyutunda taşmıyor."
   ],
   "force": false
 }
