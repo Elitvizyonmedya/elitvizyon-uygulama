@@ -1,11 +1,12 @@
 {
-  "latestVersionName": "1.2.6",
-  "latestVersionCode": 2020,
+  "latestVersionName": "1.2.7",
+  "latestVersionCode": 2021,
   "apkUrl": "https://github.com/Elitvizyonmedya/elitvizyon-uygulama/releases/latest/download/elitvizyonmedya.apk",
-  "sha256": "a8d1812bd0146208ffa82baee4e4e106be5fd6908b128ee3e91e16ca185b1c34",
+  "sha256": "b7ad2596373324af64e04d43f824c3840191ab1e266edc986b39d4bba4d9cb65",
   "changelog": [
-    "Sağlık, Kadın/Yaşam ve Kültür-Sanat kategorileri kaldırıldı; yerlerine Dergi eklendi.",
-    "Dergi sekmesi, menüdeki Dergi ve Prodüksiyon > Dergi, web sitesindeki dergiyi uygulama içinde açar; dergi sayfaları uygulama içinden okunabilir."
+    "Haberler doğrudan elitvizyon.net üzerinden ters piramit formatında ve kaynaksız olarak çekilir; haber detayları dış siteye yönlendirmeden uygulama içinde açılır.",
+    "Üst çubuktaki profil ikonuna ve menüye Üye Girişi (elitvizyon.net üyelik) eklendi.",
+    "Menüye ve sliderdaki ELITX kartına ElitX kurumsal tanıtım sayfası bağlandı."
   ],
   "force": false
 }
