@@ -1,12 +1,11 @@
 {
-  "latestVersionName": "1.2.7",
-  "latestVersionCode": 2021,
+  "latestVersionName": "1.2.8",
+  "latestVersionCode": 2022,
   "apkUrl": "https://github.com/Elitvizyonmedya/elitvizyon-uygulama/releases/latest/download/elitvizyonmedya.apk",
-  "sha256": "b7ad2596373324af64e04d43f824c3840191ab1e266edc986b39d4bba4d9cb65",
+  "sha256": "444496eba0b8e89267d235ba8e4202fe9215e181fd49b84eb9d99d119bc7fff7",
   "changelog": [
-    "Haberler doğrudan elitvizyon.net üzerinden ters piramit formatında ve kaynaksız olarak çekilir; haber detayları dış siteye yönlendirmeden uygulama içinde açılır.",
-    "Üst çubuktaki profil ikonuna ve menüye Üye Girişi (elitvizyon.net üyelik) eklendi.",
-    "Menüye ve sliderdaki ELITX kartına ElitX kurumsal tanıtım sayfası bağlandı."
+    "Sliderdaki reklamlar kurumsal markalarla yenilendi: McDonald's, Shell ve Arçelik yerine Türk Hava Yolları, Beko ve Turkcell.",
+    "ELITX Technology reklamı ve program afişleri aynı kaldı."
   ],
   "force": false
 }

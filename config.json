@@ -1,5 +1,5 @@
 {
-  "configVersion": 7,
+  "configVersion": 8,
   "uygulama": {
     "ad": "Elitvizyonmedya",
     "slogan": "Gündem, piyasalar ve hava durumu — tek ekranda.",
@@ -62,24 +62,24 @@
   ],
   "reklamlar": [
     {
-      "id": "mcdonalds",
-      "baslik": "McDonald’s mı söylesek?",
-      "gorsel": "https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/images/reklam1-mcdonalds.webp",
-      "link": "https://www.mcdonalds.com.tr",
+      "id": "thy",
+      "baslik": "Türk Hava Yolları",
+      "gorsel": "https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/images/reklam1-thy.webp",
+      "link": "https://www.turkishairlines.com/",
       "linkModu": "inApp"
     },
     {
-      "id": "shell",
-      "baslik": "Shell ile karada da uçun",
-      "gorsel": "https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/images/reklam2-shell.webp",
-      "link": "https://havadakaradakazan.com",
+      "id": "beko",
+      "baslik": "Beko",
+      "gorsel": "https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/images/reklam2-beko.webp",
+      "link": "https://www.beko.com.tr/",
       "linkModu": "inApp"
     },
     {
-      "id": "arcelik",
-      "baslik": "Arçelik Ek Garanti",
-      "gorsel": "https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/images/reklam3-arcelik.webp",
-      "link": "https://www.arcelik.com.tr/ek-garanti",
+      "id": "turkcell",
+      "baslik": "Turkcell",
+      "gorsel": "https://raw.githubusercontent.com/Elitvizyonmedya/elitvizyon-uygulama/main/images/reklam3-turkcell.webp",
+      "link": "https://www.turkcell.com.tr/",
       "linkModu": "inApp"
     },
     {
@@ -101,7 +101,7 @@
     },
     {
       "tip": "reklam",
-      "ref": "mcdonalds"
+      "ref": "thy"
     },
     {
       "tip": "haber",
@@ -117,7 +117,7 @@
     },
     {
       "tip": "reklam",
-      "ref": "shell"
+      "ref": "beko"
     },
     {
       "tip": "haber",
@@ -133,7 +133,7 @@
     },
     {
       "tip": "reklam",
-      "ref": "arcelik"
+      "ref": "turkcell"
     },
     {
       "tip": "haber",
