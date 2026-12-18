@@ -1,11 +1,12 @@
 {
-  "latestVersionName": "1.2.8",
-  "latestVersionCode": 2022,
+  "latestVersionName": "1.2.9",
+  "latestVersionCode": 2023,
   "apkUrl": "https://github.com/Elitvizyonmedya/elitvizyon-uygulama/releases/latest/download/elitvizyonmedya.apk",
-  "sha256": "444496eba0b8e89267d235ba8e4202fe9215e181fd49b84eb9d99d119bc7fff7",
+  "sha256": "8e3c613ddc286fbfa15bc61e5b15ae0464775bdcde9502a6d5e8e297e5640414",
   "changelog": [
-    "Sliderdaki reklamlar kurumsal markalarla yenilendi: McDonald's, Shell ve Arçelik yerine Türk Hava Yolları, Beko ve Turkcell.",
-    "ELITX Technology reklamı ve program afişleri aynı kaldı."
+    "Yeni: Köşe Yazıları bölümü (Menü > Diğer > Köşe Yazıları). Köşe yazıları uygulama içinde listelenir ve okunur.",
+    "elitvizyon.net'e eklenen yeni köşe yazıları uygulamada otomatik görünür.",
+    "Diğer sekmeler, haberler, dergi, reklamlar ve tema aynı kaldı."
   ],
   "force": false
 }
