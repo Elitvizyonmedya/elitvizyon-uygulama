@@ -1,12 +1,13 @@
 {
-  "latestVersionName": "1.2.11",
-  "latestVersionCode": 2025,
+  "latestVersionName": "1.2.12",
+  "latestVersionCode": 2026,
   "apkUrl": "https://github.com/Elitvizyonmedya/elitvizyon-uygulama/releases/latest/download/elitvizyonmedya.apk",
-  "sha256": "11104bd29c8aa0893af5d9981c8f1d90b6ff2abbb1c85520923b0cedeb40df80",
+  "sha256": "840cf53e25d07279dfec5ab88e6ca3b931d12ab08ffe448d5fb25bee94194ff0",
   "changelog": [
-    "Haberlerin altına elitvizyon.net ile ortak çalışan Yorumlar bölümü eklendi.",
-    "Herkes tüm yorumları okuyabilir; giriş yapmış üyeler yorum yazabilir ve kendi yorumlarını silebilir.",
-    "Haberden ayrılmadan uygulama içinde Giriş Yap ve Ücretsiz Üye Ol penceresi eklendi (elitvizyon.net üyelik hesabıyla ortak)."
+    "Yeni Son Dakika bölümü eklendi: ana sayfada ANASAYFA sekmesinin yanında, kırmızı yanıp sönen canlı işaretiyle SON DAKİKA sekmesi ve menüde Son Dakika girişi.",
+    "Son dakika haberleri elitvizyon.net/son-dakika/ ile aynı canlı akıştan gelir; sayfa açıkken 60 saniyede bir otomatik yenilenir, aşağı çekerek de yenilenebilir.",
+    "Her haberde TSİ saati, kategori etiketi, başlık ve özet görünür; kategori filtreleriyle seçim yapılabilir.",
+    "Habere dokununca tam metin, TSİ tarih/saat ve Paylaş düğmesi açılır."
   ],
   "force": false
 }
