@@ -1,13 +1,11 @@
 {
-  "latestVersionName": "1.2.13",
-  "latestVersionCode": 2027,
+  "latestVersionName": "1.2.14",
+  "latestVersionCode": 2028,
   "apkUrl": "https://github.com/Elitvizyonmedya/elitvizyon-uygulama/releases/latest/download/elitvizyonmedya.apk",
-  "sha256": "26368378212947a2abf01a60a01467d25dc440593814c468ad4c94493c3bac76",
+  "sha256": "54dcc98651568dc83e4c3091779c03fff5485949f31e971066339b969730b2cd",
   "changelog": [
-    "Canlı Son Depremler (AFAD) ekranı eklendi: ana sayfada SON DAKİKA sekmesinin yanında SON DEPREMLER sekmesi ve menüde Son Depremler girişi.",
-    "Liste resmi AFAD verileriyle gelir; sayfa açıkken 60 saniyede bir otomatik yenilenir, aşağı çekerek veya yenile düğmesiyle de yenilenebilir.",
-    "Son 24 saat toplamı, en büyük deprem ve son güncelleme saati özet kartlarda gösterilir; 3.0+/4.0+ filtreleri ve şehir/bölge araması ile liste daraltılabilir.",
-    "Her kayıtta büyüklük, yer, derinlik (km), TSİ tarih/saat, üzerinden geçen süre ve koordinatlar yer alır."
+    "Haber video desteği eklendi: haberlerdeki YouTube videoları ve sitede barındırılan videolar uygulama içinde 16:9 video oynatıcıyla izlenebiliyor.",
+    "Video içeren haberlerin kartlarına Video rozeti eklendi."
   ],
   "force": false
 }
