@@ -1,11 +1,10 @@
 {
-  "latestVersionName": "1.2.14",
-  "latestVersionCode": 2028,
+  "latestVersionName": "1.2.18",
+  "latestVersionCode": 2032,
   "apkUrl": "https://github.com/Elitvizyonmedya/elitvizyon-uygulama/releases/latest/download/elitvizyonmedya.apk",
-  "sha256": "54dcc98651568dc83e4c3091779c03fff5485949f31e971066339b969730b2cd",
+  "sha256": "ccbe42e0dce6eabbda8a2a326e6456e7c76e8cbdf0b3519954827267da256b2b",
   "changelog": [
-    "Haber video desteği eklendi: haberlerdeki YouTube videoları ve sitede barındırılan videolar uygulama içinde 16:9 video oynatıcıyla izlenebiliyor.",
-    "Video içeren haberlerin kartlarına Video rozeti eklendi."
+    "Spor bölümüne Bay Elit kartı eklendi: canlı futbol ve basketbol skorlarını takip edebilir, günün maçları için ücretsiz tahmin yapabilirsiniz."
   ],
   "force": false
 }
