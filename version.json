@@ -1,10 +1,10 @@
 {
-  "latestVersionName": "1.2.18",
-  "latestVersionCode": 2032,
+  "latestVersionName": "1.2.19",
+  "latestVersionCode": 2033,
   "apkUrl": "https://github.com/Elitvizyonmedya/elitvizyon-uygulama/releases/latest/download/elitvizyonmedya.apk",
-  "sha256": "ccbe42e0dce6eabbda8a2a326e6456e7c76e8cbdf0b3519954827267da256b2b",
+  "sha256": "d19bfb3faae445e107dd6fe1fd1e8af29ec0782f741eab875a48891805a0da99",
   "changelog": [
-    "Spor bölümüne Bay Elit kartı eklendi: canlı futbol ve basketbol skorlarını takip edebilir, günün maçları için ücretsiz tahmin yapabilirsiniz."
+    "Uygulama artık elitvizyon.net sitesini birebir açar. Yeni uygulama simgesi ve açılış ekranı eklendi. Spor bölümündeki Bay Elit bölümüne uygulama içinden ulaşabilirsiniz."
   ],
   "force": false
 }
